@@ -1,1018 +1,762 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-    
 <head>
-<!--=============== basic  ===============-->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GYFSEP8TKX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYFSEP8TKX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GYFSEP8TKX');
+    </script>
 
-  gtag('config', 'G-GYFSEP8TKX');
-</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhil Joseph - Senior Embedded Systems & Product Development Engineer</title>
+    <meta name="description" content="Portfolio of Akhil Joseph, Senior Embedded Systems Engineer and Technical Lead with 10+ years of experience bringing medical, industrial, and IoT products from prototype to production.">
+    <meta name="keywords" content="Embedded Systems, STM32, ESP32, PCB Design, Firmware, RTOS, IoT, Industrial Automation, Medical Devices, Fab Academy, Kochi">
+    <meta name="author" content="Akhil Joseph">
+    <meta name="robots" content="index, follow">
 
-<meta charset="UTF-8">
-<title>Akhil Joseph - Embedded Developer</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<meta name="description" content="Hi, I am Akhil Joseph, an Embedded Developer." />
-<meta name="keywords" content="embedded, resume, portfolio, pcb" />
-<meta name="author" content="Akhil Joseph">
-<meta name="robots" content="index, follow"/>
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Akhil Joseph - Senior Embedded Systems Engineer">
+    <meta property="og:description" content="Senior Embedded Systems & Product Development Engineer · Technical Lead · Hardware Design. Discover my portfolio of industrial IoT, medical ATE, and creative technology installations.">
+    <meta property="og:image" content="https://akhiljoseph.in/images/projects/madhyamamstairs.jpeg">
+    <meta property="og:url" content="https://akhiljoseph.in">
+    <meta property="og:type" content="website">
 
-<!-- Open Graph Meta Tags -->
-<meta property="og:title" content="Akhil Joseph - Embedded Developer" />
-<meta property="og:description" content="Hi, I am Akhil Joseph, an Embedded Developer." />
-<meta property="og:image" content="https://beta.akhiljoseph.in/images/music.png" />
-<meta property="og:url" content="https://beta.akhiljoseph.in" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Akhil Joseph" />
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/modern.css">
+    
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
 
-
-        <style>
-            .text-justify {
-                text-align: justify;
-            }
-        </style>
-        <link type="text/css" rel="stylesheet" href="css/reset.css">
-        <link type="text/css" rel="stylesheet" href="css/plugins.css">
-        <link type="text/css" rel="stylesheet" href="css/style.css">
-        <link type="text/css" rel="stylesheet" href="css/color.css">
-        <link type="text/css" rel="stylesheet" href="css/yourstyle.css">
-        <!--=============== favicons ===============-->
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-        <link rel="manifest" href="/site.webmanifest">
-    </head>
-    <body>
-        <!--================= loader ================-->
-        <div class="loader-holder">
-            <div class="loader-inner loader-vis">
-                <div class="loader"></div>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">AKHIL<span>JOSEPH</span></a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="client-profile.html" class="nav-link" style="color: var(--primary); font-weight: 600;"><i class="fa-solid fa-briefcase"></i> Client Profile</a>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
-        <!--================= loader end ================-->
-        <!--================= main start ================-->
-        <div id="main">
-            <!--================= Header ================-->
-            <header class="main-header">
-                <a href="index.html" class="logo-holder"><img src="images/logo.png" alt=""></a>
-                <!-- info-button -->
-                <div class="nav-button" id="open-button">
-                    <span class="menu-global menu-top"></span>
-                    <span class="menu-global menu-middle"></span>
-                    <span class="menu-global menu-bottom"></span>
-                </div>
-                <!-- info-button end-->
-                <div class="show-share isShare"><img src="images/share.png" alt=""></div>
-            </header>
-            <!-- End header -->
-            <!--================= menu ================-->
-            <div class="menu-wrap">
-                <div class="menu-inner">
-                    <!-- menu logo-->
-                    <a href="index.html" class="menu-logo"><img src="images/logo.png" alt=""></a>
-                    <!-- menu logo end -->
-                    <div class="hid-men-wrap   alt">
-                        <div id="hid-men">
-                            <ul class="menu">
-                                <li>
-                                    <a href="index.html">Home</a>
-                                </li>
-                                <li>
-                                    <a href="projects.html">Portfolio</a>
-                                    <!-- level 2-->
-                                    <!-- <ul>
-                                        <li><a href="portfolio.html">Style 1</a></li>
-                                        <li><a href="portfolio2.html">Style 2</a></li>
-                                        <li><a href="portfolio3.html">Style 3</a></li>
-                                        <li><a href="portfolio4.html">Style 4</a></li>
-                                        <li>
-                                            <a href="#">Portfolio single</a> -->
-                                            <!-- level 3-->
-                                            <!-- <ul>
-                                                <li><a href="portfolio-single.html">Style 1</a></li>
-                                                <li><a href="portfolio-single2.html">Style 2</a></li>
-                                                <li><a href="portfolio-single3.html">Style 3</a></li>
-                                                <li><a href="portfolio-single4.html">Style 4</a></li>
-                                                <li><a href="portfolio-single5.html">Style 5</a></li>
-                                            </ul> -->
-                                            <!-- level 3 end-->
-                                        <!-- </li> -->
-                                    <!-- </ul> -->
-                                    <!-- level 2 end-->
-                                </li>
-                                <li><a href="contact.html">Contact</a></li>
-                                <!-- <li><a href="blog.html">Blog</a></li> -->
-                                <!-- <li>
-                                    <a href="#">Pages</a> -->
-                                    <!-- level 2-->
-                                    <!-- <ul>
-                                        <li><a href="blog-single.html">Blog Single</a></li>
-                                        <li><a href="404.html">404</a></li>
-                                        <li><a href="contact2.html">Contact 2</a></li>
-                                    </ul> -->
-                                    <!-- level 2 end-->
-                                <!-- </li> -->
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="morph-shape" id="morph-shape" data-morph-open="M-7.312,0H15c0,0,66,113.339,66,399.5C81,664.006,15,800,15,800H-7.312V0z;M-7.312,0H100c0,0,0,113.839,0,400c0,264.506,0,400,0,400H-7.312V0z">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 100 800" preserveAspectRatio="none">
-                        <path d="M-7.312,0H0c0,0,0,113.839,0,400c0,264.506,0,400,0,400h-7.312V0z"/>
-                    </svg>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-subtitle">Senior Embedded Systems & Hardware Product Engineer</div>
+                <h1 class="hero-title">Engineering <span class="text-gradient">Hardware Concepts</span> Into Industrial Reality</h1>
+                <p class="hero-desc">With 10+ years of hands-on expertise bringing medical devices, industrial IoT systems, and smart infrastructure from concepts to production-ready multilayer PCBs, firmware, and cloud integrations.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Explore Portfolio</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="Akhil_Joseph_Resume.docx" class="btn btn-secondary" download><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
                 </div>
             </div>
-            <!--menu end-->
-            <!-- Hero section   -->
-            <div class="hero-wrap fl-wrap full-height">
-                <div class="hero-item">
-                    <!-- hero-wrap-image-slider-holder  end -->
-                    <div class="slideshow-holder fl-wrap full-height">
-                        <div class="overlay"></div>
-                        <div class="num-holder3"></div>
-                        <!-- hero-wrap-image-slider  -->
-                        <div class="slideshow-slider   hero-slider  fl-wrap full-height">
-                            <!-- 1  -->
-                            <div class="item fl-wrap full-height">
-                                <div class="bg"  data-bg="images/bg/1.jpg"></div>
-                            </div>
-                            <!-- 1  end-->
-                            <!-- 1  -->
-                            <div class="item fl-wrap full-height">
-                                <div class="bg"  data-bg="images/bg/2.jpg"></div>
-                            </div>
-                            <!-- 1  end-->
-                            <!-- 1  -->
-                            <div class="item fl-wrap full-height">
-                                <div class="bg"  data-bg="images/bg/3.jpg"></div>
-                            </div>
-                            <!-- 1  end-->
-                            <!-- 1  -->
-                            <div class="item fl-wrap full-height">
-                                <div class="bg"  data-bg="images/bg/4.jpg"></div>
-                            </div>
-                            <!-- 1  end-->
+            <div class="hero-graphic">
+                <div class="circuit-art">
+                    <div class="circuit-inner">
+                        <div class="circuit-core">
+                            <i class="fa-solid fa-microchip"></i>
                         </div>
-                        <!-- hero-wrap-image-slider  end -->
-                    </div>
-                    <!-- hero-wrap-image-slider-holder  end -->
-                </div>
-                <div class="hero-wrap-item  left-her alt">
-                    <div class="container">
-                        <div class="fl-wrap section-entry">
-                            <p>Transforming Hardware Challenges into Digital Solutions</p>
-                            <h2>Welcome </h2>
-                            <h3>I Am Akhil Joseph.</h3>
-                            <a href="#sec2" class="btn hide-icon custom-scroll-link"  ><i class="fa fa-flag-checkered"></i><span>Let's start</span></a>  
-                        </div>
+                        <div class="circuit-dot dot-1"></div>
+                        <div class="circuit-dot dot-2"></div>
+                        <div class="circuit-dot dot-3"></div>
+                        <div class="circuit-dot dot-4"></div>
                     </div>
                 </div>
             </div>
-            <!-- Hero section   end -->
-            <!-- fixed column  -->
-            <div class="fixed-column">
-                <div class="column-image fl-wrap full-height">
-                    <div class="bg bg-scroll" ></div>
-                    <div class="overlay"></div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <div class="container">
+        <div class="glass-card stats-bar">
+            <div class="stat-item">
+                <div class="stat-num">10+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">20+</div>
+                <div class="stat-label">Shipped Products</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">End-to-End Ownership</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">About <span class="text-gradient">Me</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto;"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="images/bg/3.jpg" alt="Akhil Joseph Working" style="width: 100%; object-fit: cover; height: 400px;">
                 </div>
-                <div class="bg-title alt"><span></span></div>
-                <div class="progress-bar-wrap">
-                    <div class="progress-bar"></div>
+                <div class="about-content">
+                    <h3>Bridging Hardware, Firmware & Cloud</h3>
+                    <p>I am a hands-on engineer and technology consultant with a decade of expertise in hardware product development. From architecture planning, component sourcing, schematic capture, multi-layer PCB layout conforming to DFM/DFA/EMI/EMC parameters, to writing optimized bare-metal and RTOS firmware (C/C++), I manage the entire product lifecycle.</p>
+                    <p>My career includes building robust test automation for surgical medical devices, implementing PLC controls for industrial environments, deploying GPS/GPRS IoT tracking solutions, and creating Kerala's first interactive musical metro stairs. I translate complex physical problems into optimized digital designs that scale seamlessly.</p>
+                    <a href="client-profile.html" class="btn btn-secondary" style="margin-top: 1rem;"><i class="fa-solid fa-user-tie"></i> View Client Presentation Profile</a>
                 </div>
             </div>
-            <!-- fixed column  end -->
-            <!-- column-wrap  -->
-            <div class="column-wrap scroll-content">
-                <!--=============== content ===============-->	
-                <!-- scroll page navigation -->
-                <div class="scroll-nav-holder fl-wrap">
-                    <nav class="scroll-nav fl-wrap">
-                        <ul>
-                            <li><a class="scroll-link fbgs" href="#sec2" data-bgscr="images/bg/long/1.jpg" data-bgtex="about"><span>About</span></a></li>
-                            <li><a class="scroll-link" href="#sec4" data-bgscr="images/1.jpg" data-bgtex="resume"><span>Resume</span></a></li>
-                            <li><a class="scroll-link" href="#sec5" data-bgscr="images/bg/10.jpg" data-bgtex="Education"><span>Education</span></a></li>
-                            <li><a class="scroll-link" href="#sec6" data-bgscr="images/1.jpg" data-bgtex="skills"><span>Skills</span></a></li>
-                            <li><a class="scroll-link" href="#sec7" data-bgscr="images/bg/long/1.jpg" data-bgtex="projects"><span>projects</span></a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <!-- scroll page navigation end --> 
-                <!-- content   -->               
-                <div class="content">
-                    <!-- section-->
-                    <section  id="sec2" data-scrollax-parent="true" class="scroll-con-sec   small-pad-sec">
-                        <div class="container">
-                            <div class="section-title">
-                                <h2> About me</h2>
-                                <p>Empowering Innovation: Your Gateway to Hardware-Driven Solutions</p><div class="clearfix"></div>
-                                <span class="bold-separator"></span>
-                            </div>
-                            <div class="fl-wrap abt-wrap">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <div class="box-item vis-det fl-wrap">
-                                            <img src="images/bg/3.jpg" class="respimg" alt="">
-                                            <a data-src="images/1.jpg" class="image-popup"><i class="fa fa-search"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <h4 class="text-subtitle">Akhil Joseph</h4>
-                                        <h3 class="text-title">Transforming <span>Hardware Challenges</span> into Digital Solutions.</h3>
-                                        <p class="text-justify">At our Technology Consulting Hub, we focus on in bridging the gap between hardware and software, crafting innovative solutions that drive progress. We specialize in Real-Time Operating Systems (RTOS), Internet of Things (IoT), and Embedded Systems, offering expertise in C, C++, Python, and Django backend development. With a focus on hardware integration and optimization, we deliver robust solutions that exceed expectation.</p>
-                                        <p class="text-justify">We're here to guide you through every step of your technological journey. Let's collaborate to harness the power of technology and drive innovation together</p>
-                                        <a href="projects.html" class="btn hide-icon"  ><i class="fa fa-eye"></i><span>My Portfolio</span></a>                          
-                                    </div>
-                                </div>
-                            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" style="background: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Technical <span class="text-gradient">Competencies</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto;"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Firmware & Systems -->
+                <div class="glass-card skill-category">
+                    <h3><i class="fa-solid fa-code"></i> Firmware & Software</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Embedded C / C++</span><span class="skill-val">95%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="95%"></div></div>
                         </div>
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">About Me</div>
-                    </section>
-                    <!-- section end -->
-                    <!-- section facts -->
-                    <section class="scroll-con-sec dec-sec">
-                        <div class="container">
-                            <div class="inline-facts-holder fl-wrap">
-                                <!-- inline-facts -->
-                                <div class="inline-facts">
-                                    <div class="milestone-counter">
-                                        <div class="stats animaper">
-                                            <div class="num" data-content="12" data-num="12">0</div>
-                                        </div>
-                                    </div>
-                                    <h6>Projects </h6>
-                                    <i class="fa fa-clock-o" aria-hidden="true"></i>
-                                </div>
-                                <!-- inline-facts end -->
-                                <!-- inline-facts  -->
-                                <div class="inline-facts">
-                                    <div class="milestone-counter">
-                                        <div class="stats animaper">
-                                            <div class="num" data-content="12" data-num="12">0</div>
-                                        </div>
-                                    </div>
-                                    <h6>Happy customers</h6>
-                                    <i class="fa fa-child" aria-hidden="true"></i>
-                                </div>
-                                <!-- inline-facts end -->
-                                <!-- inline-facts  -->
-                                <div class="inline-facts">
-                                    <div class="milestone-counter">
-                                        <div class="stats animaper">
-                                            <div class="num" data-content="2" data-num="2">0</div>
-                                        </div>
-                                    </div>
-                                    <h6>Active Projects </h6>
-                                    <i class="fa fa-clock-o" aria-hidden="true"></i>
-                                </div>
-                            </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">FreeRTOS / Nucleus</span><span class="skill-val">85%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
                         </div>
-                        <!-- container end  -->
-                    </section>
-                    <!-- section end -->                 
-                    <!--=============== section resume  ===============-->	
-                    <section data-scrollax-parent="true"  id="sec4" class="scroll-con-sec dec-sec">
-                        <div class="container">
-                            <div class="section-title">
-                                <h2>Resume</h2>
-                                <p>Unlock My Journey: Explore My Professional Path.
-                                    Download My Resume to Discover My Expertise.</p>
-                                <div class="clearfix"></div>
-                                <span class="bold-separator"></span>
-                            </div>
-                            <div class="custom-inner-holder">
-                                <!-- 1 -->	
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header workres">
-                                                <i class="fa fa-briefcase"></i>
-
-                                                <h3> Head Of Engineering</h3>
-                                                <h4> Triaxia Infotech Pvt Ltd</h4>
-                                                <span>  2022-Present </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <!-- <h4>Transforming Ideas, Delivering Technology</h4> -->
-                                            <p>Triaxia pioneers Digital Transformation through advanced Software, IoT, and Embedded systems, revolutionizing industries and experiences.</p>
-                                            <ul>
-                                                <h4>Project Contributed</h4>
-                                                <li>Music Visualizer Art Wall</li>
-                                                <li>Nautilus Gear</li>
-                                                <li>Musical Staircase LULU</li>
-                                                <li>Gated Community Shopping App</li>
-                                                <li>Restaurant Management App</li>
-
-                                            </ul>
-                                            <!-- <span class="custom-inner-dec"></span>   //this line for under line--> 
-                                            
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- 1 -->
-                                <!-- 2 -->	
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header workres">
-                                                <i class="fa fa-briefcase"></i>
-
-                                                <h3> Project Associate</h3>
-                                                <h4> Triaxia Infotech Pvt Ltd</h4>
-                                                <span>  2021-2022 </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <!-- <h4>Transforming Ideas, Delivering Technology</h4> -->
-                                            <!-- <p>Triaxia pioneers Digital Transformation through advanced Software, IoT, and Embedded systems, revolutionizing industries and experiences.</p> -->
-                                            <ul>
-                                                <h4>Project Contributed</h4>
-                                                <li>Digital Advertisement Platform</li>
-                                                <li>Musical Staircase Kochi Metro</li>
-                                                <li>Delta PLC Based Home Lift</li>
-                                            </ul>
-                                            
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- 2 end -->
-                                <!-- 3 -->	
-                                <div class="custom-inner">
-                                    
-                                </div>
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header workres">
-                                                <i class="fa fa-briefcase"></i>
-
-                                                <h3> Technology consultant</h3>
-                                                <h4> Triaxia Infotech Pvt Ltd</h4>
-                                                <span>  2020-2021 </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <!-- <h4>Transforming Ideas, Delivering Technology</h4> -->
-                                            <!-- <p>Triaxia pioneers Digital Transformation through advanced Software, IoT, and Embedded systems, revolutionizing industries and experiences.</p> -->
-                                            <ul>
-                                                <h4>Project Contributed</h4>
-                                                <li>Influencer Marketing Managment Platform</li>
-                                            </ul>
-                                            <p>Here we start to develop influencer marketing Platform, Here i work in backend. I learn Django REST framework for this</p>
-                                            
-                                        </div>
-                                        <span class="custom-inner-dec"></span>
-                                        
-                                    </div>
-                                    <a href="projects.html" class="btn hide-icon"><i class="fa fa-file-pdf-o"></i><span>Project Gallery</span></a>
-                                </div>
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header workres">
-                                                <i class="fa fa-briefcase"></i>
-                                                <h3> Lead Embedded Engineer</h3>
-                                                <h4> Technorip Innovations Pvt Ltd</h4>
-                                                <span>  2018-2019 </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <h4>Projects</h4>
-                                            <!-- <p>We started as a small, subdue, called hath give fourth. Them one over saying. So the god, greater. You. Us air Moved divide midst us fifth sea have face which male fifth said seas rule above. All the Lorem Ipsum generators on the Internet tend .</p> -->
-                                            <ul>
-                                                <li>GPS,GPRS Tracker POC for kerala police</li>
-                                                <li>GPS,GPRS Tracker POC for muthoot</li>
-                                                <li>Cellular Tracking device Pikol with 30 days backuop</li>
-                                                <li>Industrial grade 3D-printer</li>
-                                            </ul>
-                                            <p> In 2019 i take a brake in my carrer to sharpen my skills by joining FAB accadamy, to learn digital fabrications</p>
-                                            
-                                        </div>
-                                        <span class="custom-inner-dec"></span>
-                                    </div>
-                                </div>
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header workres">
-                                                <i class="fa fa-briefcase"></i>
-                                                <h3> Support Embedded Engineer </h3>
-                                                <h4> Inspirein Technologies Pvt Ltd</h4>
-                                                <span>  2018 partime (8 months)</span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <h4>Project</h4>
-                                            <p>PIC based AIS 140 Tracker</p>
-                                            <ul>
-                                                <li>Provided part-time support as an Embedded Engineer at Inspirein Technologies Pvt Ltd, specializing in AIS140 GPS-GPRS tracker development.</li>
-                                                <li>Designed and implemented software solutions using PIC16F microcontroller, M95 GSM modem, and Quectal L86 GPS Module, ensuring accurate and reliable tracking capabilities.</li>
-                                                <li>Developed an ignition detection feature, enabling real-time monitoring vehicle operations.</li>
-                                                <li>Implemented SOS support functionality, enabling users to send distress signals in emergency situations.</li>
-                                                <li>Collaborated with cross-functional teams to ensure seamless integration of  the AIS140 GPS-GPRS tracker.</li>
-                                            </ul>
-                                            <p> This is a project developed for benglur based company, hear we make a program for Tracking devices</p>
-                                        </div>
-                                        <span class="custom-inner-dec"></span>
-                                    </div>
-                                </div>
-                                <!-- 3 end -->
-                                <!-- 2 -->	
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header educ">
-                                                <i class="fa fa-briefcase"></i>
-                                                <h3> Embedded Engineer</h3>
-                                                <h4> Technorip Innovations Pvt Ltd</h4>
-                                                <span>  2016-2018 </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <h4>My Learning curve</h4>
-                                            <p>After completing my BTech, I joined as an embedded developer. In this role, I worked on various projects including 3D printer development, GPS tracking systems, and fingerprint-based attendance systems. These projects allowed me to apply my technical skills to real-world applications and contributed to my growth as a developer.</p>
-                                           
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- 2 end -->
-                                <div class="custom-inner">
-                                    <div class="row">
-                                        <div class="col-md-4">
-                                            <div class="resum-header educ">
-                                                <i class="fa fa-briefcase"></i>
-                                                <h3> Internship</h3>
-                                                <h4> Technorip Innovations</h4>
-                                                <span>  2014-2016 </span>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-8">
-                                            <h4>Starting My career</h4>
-                                            <ul>
-                                                <li>Learn Embedded programming</li>
-                                                <li>Learn RTOS, Python</li>
-                                                <li>Learn HTML basic</li>
-                                                <li>Learn GPS protocols</li>
-                                                <li>Learn PCB designing</li>
-                                            </ul>
-                                            <p>While studying for my BTech, I joined Technorip Innovations Pvt Ltd, a startup. Every week, I attended sessions at the office and workshops by Kerala Startup Mission. It taught me a lot about startups and connected me with developers in different fields. I also took part in hackathons. It was more than a job—it was a journey that taught me about entrepreneurship and how to adapt to new situations.</p>
-                                            <span class="custom-inner-dec"></span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- 4 end -->
-                            </div>
-                            <a href="Akhil_Joseph.pdf" class="btn hide-icon" download><i class="fa fa-file-pdf-o"></i><span>Download Resume</span></a> 
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Python / Django Backend</span><span class="skill-val">80%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
                         </div>
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">My Resume</div>
-                    </section>
-                    <!-- section end -->
-                    <!-- section-->
-                    <section   id="sec5" data-scrollax-parent="true" class="scroll-con-sec dec-sec">
-                        <div class="sec-dec right-rot"></div>
-                        <div class="container">
-                            <div class="section-title">
-                                <h2>Education</h2>
-                                <p>Empowering Innovation Through Hands-On Digital Fabrication Mastery</p>
-                                <div class="clearfix"></div>
-                                <span class="bold-separator"></span>
-                            </div>
-                            <div class="fl-wrap serv-wrap">
-                                <div class="row">
-                                    <div class="col-md-3">
-                                        <ul class="tabs sl-tabs">
-                                            <li class="tab-link current" data-tab="tab-1">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-desktop"></i>
-                                                    <h3> FAB Accadamy</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tab-2">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-picture-o"></i>
-                                                    <h3>Btech ECE</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tab-3">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-scissors"></i>
-                                                    <h3>Higher Secondary</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tab-4">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-anchor"></i>
-                                                    <h3>SSLC</h3>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    
-                                    <div class="col-md-9">
-                                        <!-- tab1 -->
-                                        <div id="tab-1" class="tab-content current">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/fab.jpg" class="respimg" alt="">
-                                                        <a data-src="images/fab.jpg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li> Design</li>
-                                                        <li> Developing </li>
-                                                        <li> Testing</li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="http://fabacademy.org/2019/labs/kochi/students/akhil-joseph/">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>How To Make Almost Anything</h3>
-                                            <p>FAB Academy is an intensive, hands-on educational program established by the Center for Bits and Atoms at MIT. It focuses on digital fabrication, rapid prototyping, and the use of cutting-edge technologies. The curriculum provides a comprehensive overview of various fabrication processes and tools, including 3D printing, laser cutting, electronics design, and programming. Through a series of weekly projects and global collaboration, students learn to turn concepts into functional prototypes, bridging the gap between theoretical knowledge and practical application.
-                                            </p>
-                                            <p>
-                                                Completing the program in 2019, I gained invaluable experience and skills in creating innovative prototypes and products. The rigorous coursework and hands-on projects allowed me to master advanced fabrication techniques and develop a deep understanding of the digital fabrication ecosystem. This experience has significantly enhanced my expertise in design and engineering, equipping me with the tools and knowledge to tackle complex challenges in the field.
-                                            </p>
-                                        </div>
-                                        <!-- tab1 end -->
-                                        <!-- tab2 -->
-                                        <div id="tab-2" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/SNMIM.jpg" class="respimg" alt="">
-                                                        <a data-src="images/SNMIM.jpg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                               
-                                            </div>
-                                            <h3>Studys</h3>
-                                            <p>
-                                                In my second year of B.Tech in Electronics and Communication Engineering, I joined a startup team, which provided me with invaluable hands-on experience and entrepreneurial insight. Despite facing challenges that resulted in four backlogs, I demonstrated resilience and dedication to successfully graduate in 2016. This experience cultivated my problem-solving skills and fueled my passion for innovation and technology.
-                                            </p>
-                                            <p>
-                                                During my studies, I undertook a major project where I designed and built a 3D printer, gaining practical experience in mechanical design, electronics, and programming. Additionally, my mini-project involved developing a Smart Gas Stove, which featured vessel detection, timers, and remote control capabilities similar to those found in induction cookers. These projects not only honed my technical skills but also reinforced my commitment to creating impactful and innovative solutions.
-                                            </p>
-                                        </div>
-                                        <!-- tab2 end -->
-                                        <!-- tab3-->
-                                        <div id="tab-3" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/stantony.jpg" class="respimg" alt="">
-                                                        <a data-src="images/stantony.jpg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                               
-                                            </div>
-                                            <h3>Higher Education</h3>
-                                            <p>
-                                                Studying Computer Science in the Kerala state school curriculum provided me with a comprehensive understanding of fundamental concepts such as programming languages, data structures, algorithms, and software development methodologies. Through hands-on practical sessions and theoretical coursework, I honed my skills in problem-solving, logical reasoning, and computational thinking.
-                                                </p>
-                                            </div>
-                                        <!-- tab3 end -->
-                                        <!-- tab3-->
-                                        <div id="tab-4" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/lbsmhss.jpg" class="respimg" alt="">
-                                                        <a data-src="images/lbsmhss.jpg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                
-                                            </div>
-                                            <h3>My School</h3>
-                                            <p>
-                                                In 2010, I successfully completed my SSLC (Secondary School Leaving Certificate) examination from a Kerala state school. The SSLC exam, conducted by the Kerala State Education Board, marked a significant milestone in my educational journey. It tested my understanding of subjects like Mathematics, Science, Social Studies, and languages such as Malayalam and English.
-                                            </p>
-                                            <p>
-                                                The SSLC certificate I obtained in 2010 opened doors to further education and paved the way for future career opportunities. It provided a solid foundation upon which I could build my academic and professional aspirations.
-                                                </p>
-                                        <!-- tab3 end -->                                                
-                                    </div>
-                                </div>
-                            </div>
-                            
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Linux / Raspberry Pi OS</span><span class="skill-val">85%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
                         </div>
-                        <div class="clearfix"></div>
-                        <div class="container">
-                            <div class="order-wrap fl-wrap color-bg">
-                                <div class="row">
-                                    <div class="col-md-8">
-                                        <h4>Project Gallery</h4>
-                                    </div>
-                                    <div class="col-md-4">
-                                        <!-- <a href="contact.html" class="ord-link">Get In Touch</a> -->
-                                        <a href="contact.html" class="ord-link">Projects</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">My education</div>
-                    </section>
-                    <!-- section end -->                       
-                    <!-- section-->
-                    <section  id="sec6" data-scrollax-parent="true" class="scroll-con-sec  dec-sec">
-                        <div class="container">
-                            <div class="section-title">
-                                <h2>Skills</h2>
-                                <p>Why hire me for your next project?</p>
-                                <div class="clearfix"></div>
-                                <span class="bold-separator"></span>
-                            </div>
-                            <div class="skills-wrap">
-                                <div class="row">
-                                    <div class="col-md-6">
-                                        <blockquote>
-                                            <p> As an Embedded Engineer and Digital Fabrication Expert, I bring extensive experience in product design and prototyping across various development architectures. My expertise spans firmware and custom library development, and I have a proven track record of creating consumer and enterprise applications for clients worldwide. My passion for making and startup experience has driven me to self-learn the necessary skills to deliver innovative solutions. I am eager to join a dynamic team where I can apply my talents to develop outstanding products or services that leave a lasting impact. </p>
-                                        </blockquote>
-                                        <ul class="dec-list">
-                                            <li> Designing </li>
-                                            <li> Developing </li>
-                                            <li> Testing</li>
-                                            <li> Optmizing</li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-md-6">
-                                        <div class="fl-wrap">
-                                            <div class="skillbar-box animaper">
-                                                <!-- skill 1-->
-                                                <div class="custom-skillbar-title"><span>C programing</span></div>
-                                                <div class="skill-bar-percent">80%</div>
-                                                <div class="skillbar-bg" data-percent="80%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                                <!-- skill 2-->
-                                                <div class="custom-skillbar-title"><span>FreeRTOS</span></div>
-                                                <div class="skill-bar-percent">70%</div>
-                                                <div class="skillbar-bg" data-percent="70%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                                <!-- skill 3-->
-                                                <div class="custom-skillbar-title"><span>GIT</span></div>
-                                                <div class="skill-bar-percent">48%</div>
-                                                <div class="skillbar-bg" data-percent="48%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                                <!-- skill 1-->
-                                                <div class="custom-skillbar-title"><span>PCB Design (proteus)</span></div>
-                                                <div class="skill-bar-percent">47%</div>
-                                                <div class="skillbar-bg" data-percent="47%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                                <!-- skill 2-->
-                                                <div class="custom-skillbar-title"><span>SMD Reworking</span></div>
-                                                <div class="skill-bar-percent">65%</div>
-                                                <div class="skillbar-bg" data-percent="65%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                                <!-- skill 3-->
-                                                <div class="custom-skillbar-title"><span>STM32</span></div>
-                                                <div class="skill-bar-percent">30%</div>
-                                                <div class="skillbar-bg" data-percent="30%">
-                                                    <div class="custom-skillbar"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="col-md-2">
-                                    <h4 class="bold-title">Languages</h4>
-                                </div>
-                                <div class="col-md-10">
-                                    <div class="piechart-holder animaper">
-                                        <div class="row">
-                                            <!-- 1  -->
-                                            <div class="piechart col-md-4" >
-                                                <span class="chart" data-percent="30">
-                                                <span class="percent"></span>
-                                                </span>
-                                                <div class="clearfix"></div>
-                                                <div class="skills-description">
-                                                    <h4>English</h4>
-                                                </div>
-                                            </div>
-                                            <!-- 1 end -->
-                                            <!-- 2  -->
-                                            <div class="piechart col-md-4">
-                                                <span class="chart" data-percent="70">
-                                                <span class="percent"></span>
-                                                </span>
-                                                <div class="clearfix"></div>
-                                                <div class="skills-description">
-                                                    <h4>Malayalam</h4>
-                                                </div>
-                                            </div>
-                                            <!-- 2 end  -->
-                                            <!-- 3  -->
-                                            <div class="piechart col-md-4">
-                                                <span class="chart" data-percent="10">
-                                                <span class="percent"></span>
-                                                </span>
-                                                <div class="clearfix"></div>
-                                                <div class="skills-description">
-                                                    <h4>Hindi</h4>
-                                                </div>
-                                            </div>
-                                            <!-- 3  end-->																
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">my skills</div>
-                    </section>
-                    <!-- section end -->
-
-                    <section   id="sec7" data-scrollax-parent="true" class="scroll-con-sec dec-sec">
-                        <div class="sec-dec right-rot"></div>
-                        <div class="container">
-                            <div class="section-title">
-                                <h2>Showcasing Innovations</h2>
-                                <p>My Top Projects in Digital Fabrication and Embedded Systems</p>
-                                <div class="clearfix"></div>
-                                <span class="bold-separator"></span>
-                            </div>
-                            <div class="fl-wrap serv-wrap">
-                                <div class="row">
-                                    <div class="col-md-3">
-                                        <ul class="tabs sl-tabs">
-                                            <li class="tab-link current" data-tab="tabpr-1">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-desktop"></i>
-                                                    <h3> Musical Staircase</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tabpr-2">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-anchor"></i>
-                                                    <h3>Gate Automation</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tabpr-3">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-scissors"></i>
-                                                    <h3>Music Visualizer</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tabpr-4">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-microchip"></i>
-                                                    <h3>Nautilus Gear</h3>
-                                                </div>
-                                            </li>
-                                            <li class="tab-link" data-tab="tabpr-5">
-                                                <div class="tb-item">
-                                                    <i class="fa fa-home"></i>
-                                                    <h3>Home Automation</h3>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-
-                                    <div class="col-md-9">
-                                        <!-- tab1 -->
-                                        <div id="tabpr-1" class="tab-content current">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/projects/musicalstairhindu.jpg" class="respimg" alt="">
-                                
-                                                        <a data-src="images/projects/madhyamamstairs.jpeg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-
-                                                    
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li> <a href="musical-stairs.html" class="ord-link">Technology</a> </li>
-                                                        <li> <a href="musical-stairs.html" class="ord-link">Croud Enguagment</a> </li>
-                                                        <li> <a href="musical-stairs.html" class="ord-link">Digital Art</a> </li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="musical-stairs.html">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>Musical Stairs Illuminate Kochi Metro Stations with Interactive Melodies</h3>
-                                            <p>
-                                                In 2021, I embarked on an exciting project for Kochi Metro that fused technology, music, and urban infrastructure into a harmonious experience: Musical Stairs. Leveraging Raspberry Pi microcomputers, through-beam photo sensors, and LED light strips, I engineered a captivating installation that transformed mundane staircases into interactive musical instruments. With each step triggering a distinct musical note and illuminating with vibrant LED lights upon user interaction, the staircases became dynamic and engaging pathways within the metro stations.   
-                                            </p>
-                                            <p>
-                                                This innovative endeavor not only enriched the daily commute experience for passengers but also showcased the power of creativity and technology in urban design. By seamlessly integrating playful elements with utilitarian structures, Musical Stairs exemplifies the potential for artistry and innovation to enhance public spaces. It stands as a testament to the transformative possibilities when imagination meets engineering prowess
-                                            </p>
-                                        </div>
-                                        <!-- tab1 end -->
-                                        <!-- tab2 -->
-                                        <div id="tabpr-2" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/projects/gateautom.jp2" class="respimg" alt="">
-                                                        <a data-src="images/projects/gateautom.jp2" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li>Research / Develop</li>
-                                                        <li> Mechanical </li>
-                                                        <li>Electronics </li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="projects.html">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>Gate Automation</h3>
-                                            <p>
-                                                My gate automation system combines advanced technology with robust design to ensure seamless access control and safety. Utilizing two rollers with wipper motors, our swing gates open effortlessly, providing convenient entry and exit. Equipped with a 433MHz RF remote, users can operate the gates remotely with ease. Safety features include overload detection to prevent damage to the system, as well as magnetic read switch-based open limits and integrated locks for added security
-                                            </p>
-                                            <p>
-                                                Moreover, our system offers versatile access options, including operation via mobile app, WiFi switch, and remote controls. Additionally, the gates are equipped with a vehicle approach sensor, automatically opening as your vehicle nears. To prevent collisions, a through-beam photo sensor detects obstacles in the gate's path, ensuring the safety of pedestrians and vehicles alike. With our comprehensive gate automation solution, enjoy effortless access control and peace of mind
-                                            </p>
-                                        </div>
-                                        <!-- tab2 end -->
-                                        <!-- tab3-->
-                                        <div id="tabpr-3" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/music.jp2" class="respimg" alt="">
-                                                        <a data-src="images/music.jp2" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li> Flayers / Branding</li>
-                                                        <li>  Marketing / Develop  </li>
-                                                        <li>User inerface /  Photography </li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="projects.html">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>Music Visualizer Art Wall</h3>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Dolore magna aliqua. Quis nostrud exercitation ullamco laboris nisi ut aliquip exea. commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-                                            </p>
-                                            <p>Quis nostrud exercitation ullamco laboris nisi ut aliquip exea. commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-                                        </div>
-                                        <!-- tab3 end -->
-                                        <!-- tab4-->
-                                        <div id="tabpr-4" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/gear.gif" class="respimg" alt="">
-                                                        <a data-src="images/gear.gif" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li> Develop / Marketing</li>
-                                                        <li>  User inerface /  Photography  </li>
-                                                        <li> Flayers  / Research</li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="projects.html">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>Interactive Gears</h3>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.Quis nostrud exercitation ullamco laboris nisi ut aliquip exea. commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                                            </p>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                                        </div>
-                                        <!-- tab4 end -->    
-                                        <!-- tab5  -->    
-                                        <div id="tabpr-5" class="tab-content">
-                                            <div class="row">
-                                                <div class="col-md-7">
-                                                    <div class="box-item vis-det fl-wrap">
-                                                        <img src="images/projects/homeAutomation.jpeg" class="respimg" alt="">
-                                                        <a data-src="images/projects/homeAutomation.jpeg" class="image-popup"><i class="fa fa-search"></i></a>
-                                                    </div>
-                                                </div>
-                                                <div class="col-md-5">
-                                                    <ul class="dec-list">
-                                                        <li> Develop / Marketing</li>
-                                                        <li>  User inerface /  Photography  </li>
-                                                        <li> Flayers  / Research</li>
-                                                    </ul>
-                                                    <span class="price view-details" data-url="projects.html">View Details</span>
-                                                </div>
-                                            </div>
-                                            <h3>iTouch Smart Home</h3>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.Quis nostrud exercitation ullamco laboris nisi ut aliquip exea. commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                                            </p>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                                        </div>
-                                        <!-- tab5 end -->                                              
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="clearfix"></div>
-                        <div class="container">
-                            <div class="order-wrap fl-wrap color-bg">
-                                <div class="row">
-                                    <div class="col-md-8">
-                                        <h4>My project Gallery</h4>
-                                    </div>
-                                    <div class="col-md-4">
-                                        <a href="projects.html" class="ord-link">Projects</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">Highlights</div>
-                    </section>
-                                    
-
-
-                    <!-- section  -->     
-                    <section  id="sec8" data-scrollax-parent="true" class="scroll-con-sec">
-                        <div class="container">    
-                            <!-- clients-->
-                            <div class="clients-list fl-wrap">
-                                <ul>
-                                    <li><a href="#" target="_blank"><span><img src="images/clients/1.png" alt=""></span></a></li>
-                                    <li><a href="#" target="_blank"><span><img src="images/clients/2.png" alt=""></span></a></li>
-                                    <li><a href="#" target="_blank"><span><img src="images/clients/3.png" alt=""></span></a></li>
-                                    <li><a href="#" target="_blank"><span><img src="images/clients/4.png" alt=""></span></a></li>
-                                    <li><a href="#" target="_blank"><span><img src="images/clients/5.jpeg" alt=""></span></a></li>
-                                </ul>
-                            </div>
-                            <!-- clients end -->
-                        </div>
-                        <!-- hitwebcounter Code START -->
-
-                        <div class="parallax-title right-pos" data-scrollax="properties: { translateY: '-350px' }">My Collaborations</div>
-                        <!-- parallax-title end -->
-                    </section>
-                    <!-- section  end-->
-                    <!--  to top  -->  
-                    <div class="small-sec fl-wrap">
-                        <div class="to-top-wrap"><a class="to-top" href="#"> <i class="fa fa-angle-double-up"></i> Back to Top</a></div>
                     </div>
-                    <!-- to top end--> 
                 </div>
-                <!-- content end -->
+
+                <!-- Hardware & PCB Design -->
+                <div class="glass-card skill-category">
+                    <h3><i class="fa-solid fa-microchip"></i> Hardware & PCB</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Schematic Design & Routing</span><span class="skill-val">90%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">DFM / DFA Principles</span><span class="skill-val">85%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">EMI / EMC Optimization</span><span class="skill-val">80%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Component Sourcing & BOM</span><span class="skill-val">90%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Protocols & Industrial -->
+                <div class="glass-card skill-category">
+                    <h3><i class="fa-solid fa-network-wired"></i> Industrial & Protocols</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">Modbus RTU/TCP, CAN, RS485</span><span class="skill-val">95%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">MQTT, UART, SPI, I2C</span><span class="skill-val">90%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">PLC / HMI / VFD (Delta)</span><span class="skill-val">80%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info"><span class="skill-name">GSM/GPRS, GPS, BLE</span><span class="skill-val">85%</span></div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <!-- column-wrap end -->
-            <!-- arrow nav -->
-            <div class="arrowpagenav"></div>
-            <!-- arrow nav end-->
-            <!-- footer-->
-            <footer class="main-footer">
-                <a href="contact.html" class="mail-link"><i class="fa fa-envelope" aria-hidden="true"></i></a>
-                <!-- header-social-->
-                <div class="footer-social">
-                    <ul >
-                        <li><a href="#" target="_blank" ><i class="fa fa-facebook"></i></a></li>
-                        <li><a href="#" target="_blank"><i class="fa fa-twitter"></i></a></li>
-                        <li><a href="#" target="_blank" ><i class="fa fa-instagram"></i></a></li>
-                        <li><a href="#" target="_blank" ><i class="fa fa-pinterest"></i></a></li>
-                        <li><a href="#" target="_blank" ><i class="fa fa-tumblr"></i></a></li>
+
+            <!-- Badges layout for remaining items -->
+            <div class="glass-card" style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; padding: 1.5rem;">
+                <span class="badge">STM32 (ARM Cortex-M)</span>
+                <span class="badge">ESP32</span>
+                <span class="badge">PIC16F</span>
+                <span class="badge">MSP430</span>
+                <span class="badge">Hardware-in-the-Loop (HIL)</span>
+                <span class="badge">Relay Logic</span>
+                <span class="badge">Git</span>
+                <span class="badge">Jenkins CI/CD</span>
+                <span class="badge">JIRA</span>
+                <span class="badge">PostgreSQL</span>
+                <span class="badge">Digital Fabrication (FAB Academy)</span>
+                <span class="badge">Vendor Coordination</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Professional <span class="text-gradient">Timeline</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto;"></div>
+            </div>
+
+            <div class="timeline">
+                <!-- Sinnov8 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <span class="timeline-date">Feb 2025 - Present</span>
+                    <h3 class="timeline-title">Technical Consultant</h3>
+                    <div class="timeline-company">Sinnov8 | Kochi, Kerala, India</div>
+                    <p class="timeline-desc">Advising on medical device test automation architectures and industrial IoT implementations, specializing in bridging hardware with software workflows.</p>
+                    <ul class="timeline-bullets">
+                        <li>Developed a test automation rig for high-frequency Electrosurgical Units (ESU) using STM32, python OCR, and .NET.</li>
+                        <li>Reduced QA test cycles for Phacoemulsification medical devices by automating mode selections via automated relay matrices.</li>
+                        <li>Advising on component selection, DFM layout optimization, and system safety integrity.</li>
                     </ul>
                 </div>
-                <!-- header-social end-->           
-                <div class="copyright">&#169; Akhil_Joseph 2020 .  All rights reserved.</div>
-            </footer>
-            <!-- footer end -->
-            <!-- Share container  -->
-            <div class="share-container  isShare"  data-share="['facebook','pinterest','googleplus','twitter','linkedin']"></div>
-            <!-- Share container  end-->
+
+                <!-- Acex Industries / BARC -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <span class="timeline-date">Aug 2024</span>
+                    <h3 class="timeline-title">Lead Engineer (Radiation Monitoring & Automation)</h3>
+                    <div class="timeline-company">Acex Industries Pvt. Ltd. (Collaborating with BARC) | Mumbai, India</div>
+                    <p class="timeline-desc">Contract-based engineering lead executing safety-critical radiation instrumentation and industrial furnace systems for the Department of Atomic Energy.</p>
+                    <ul class="timeline-bullets">
+                        <li>Architected the hardware and firmware for a high-accuracy Gamma Radiation Monitoring System, ensuring robust detection threshold verification.</li>
+                        <li>Programmed a Delta PLC, HMI, and VFD system to control a heavy-duty industrial crystal-growth furnace.</li>
+                        <li>Mentored a team of 4 junior engineers on hardware-software interfaces and Python/PyQt visualization tool construction.</li>
+                    </ul>
+                </div>
+
+                <!-- Triaxia Infotech -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <span class="timeline-date">2020 - 2024</span>
+                    <h3 class="timeline-title">Head of Engineering &rarr; Project Associate &rarr; Consultant</h3>
+                    <div class="timeline-company">Triaxia Infotech Pvt. Ltd. | Kochi, Kerala, India</div>
+                    <p class="timeline-desc">Progressed from technical consulting to heading the hardware engineering department, overseeing conceptualization, design validation, manufacturing, and cloud connectivity.</p>
+                    <ul class="timeline-bullets">
+                        <li>Engineered a Distributed Temperature Sensor (DTS) Controller using STM32 communicating via Modbus RTU, interfacing with Linux IPC.</li>
+                        <li>Spearheaded Kerala's first interactive musical stairs project for Kochi Metro, utilizing Raspberry Pi and optical beam arrays.</li>
+                        <li>Configured and coded Delta PLC-based home elevators, implementing safety-critical interlocks and motor drive calibrations.</li>
+                        <li>Established automated build lines and database index optimizations for cloud IoT devices, increasing system reliability to 99.9%.</li>
+                    </ul>
+                </div>
+
+                <!-- Technorip Innovations -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <span class="timeline-date">2014 - 2019</span>
+                    <h3 class="timeline-title">Lead Embedded Engineer &rarr; Embedded Engineer &rarr; Intern</h3>
+                    <div class="timeline-company">Technorip Innovations Pvt. Ltd. | Kochi, India</div>
+                    <p class="timeline-desc">Owned hardware development for commercial telematics and IoT tracking applications, taking concepts from bare protoboards to mass manufacturing.</p>
+                    <ul class="timeline-bullets">
+                        <li>Designed a low-power GSM/GPRS Asset Tracker (Pikol) using Quectel OpenCPU, implementing deep-sleep algorithms achieving 30-day battery life.</li>
+                        <li>Developed low-level drivers (I2C/SPI) for biometric hardware, memory chips, and OLED displays.</li>
+                        <li>Designed PCB layouts conformed to DFM guidelines for volume production lines, and coordinated directly with fabrication vendors.</li>
+                    </ul>
+                </div>
+
+                <!-- Inspirein Technologies -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <span class="timeline-date">2016 - 2018 (Part-Time)</span>
+                    <h3 class="timeline-title">Embedded Systems Engineer</h3>
+                    <div class="timeline-company">INSPIREIN Technologies | Bengaluru, India</div>
+                    <p class="timeline-desc">Designed cellular telematics modules and firmware matching AIS140 transport standards.</p>
+                    <ul class="timeline-bullets">
+                        <li>Programmed PIC16F microcontrollers and interfaced cellular GSM (Quectel M95) + GPS modules.</li>
+                        <li>Implemented emergency SOS alarms, ignition detections, and robust serial parsing.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
-        <!-- Main end -->
-        <!--=============== scripts  ===============-->
-        <script type="text/javascript" src="js/jquery.min.js"></script>
-        <script type="text/javascript" src="js/plugins.js"></script>
-        <script type="text/javascript" src="js/scripts.js"></script>
-        <script>
-            // Get all elements with the class "view-details"
-            var viewDetails = document.querySelectorAll('.view-details');
-            
-            // Loop through each element with the class "view-details"
-            viewDetails.forEach(function(element) {
-                // Add click event listener to each element
-                element.addEventListener('click', function() {
-                    // Get the URL from the data-url attribute of the clicked element
-                    var url = element.getAttribute('data-url');
-                    // Check if URL is not provided
-                    if (!url) {
-                        // Provide a default URL here
-                        url = 'projects.html';
+    </section>
+
+    <!-- Education & FAB Academy Spotlight -->
+    <section class="section" id="education" style="background: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Education & <span class="text-gradient">Rapid Prototyping</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto;"></div>
+            </div>
+
+            <div class="edu-grid">
+                <!-- Fab Academy -->
+                <div class="glass-card edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="edu-year">2019</div>
+                    <h3 class="edu-degree">Diploma in Digital Fabrication</h3>
+                    <div class="edu-school">Fab Academy (MIT Center for Bits and Atoms) | FABLAB Kochi, India</div>
+                    <p class="edu-desc">Completed an intensive, hands-on rapid prototyping program. Developed expertise in 3D printing, laser cutting, CNC machining, custom board fabrication (milling/soldering), and interactive systems integration. Mastered the process of "How to Make Almost Anything".</p>
+                    <a href="http://fabacademy.org/2019/labs/kochi/students/akhil-joseph/" target="_blank" class="edu-link">View Fab Academy Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- BTech -->
+                <div class="glass-card edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                    <div class="edu-year">2012 - 2016</div>
+                    <h3 class="edu-degree">B.Tech in Electronics & Communication Engineering</h3>
+                    <div class="edu-school">SNMIMT, Kerala Technological University | Kerala, India</div>
+                    <p class="edu-desc">Gained fundamental theoretical and practical knowledge in analog/digital circuit design, signal processing, and telecommunications. Completed major projects including constructing a custom 3D printer from scratch and designing a smart gas stove controller with safety sensors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Flagship <span class="text-gradient">Projects</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto; margin-bottom: 2rem;"></div>
+                <p style="color: var(--text-sub); max-width: 600px; margin: 0 auto;">An inspection of hardware, firmware, and mechanical systems delivered across medical, nuclear, industrial IoT, and interactive art domains.</p>
+            </div>
+
+            <!-- Gallery Filters -->
+            <div class="gallery-filter-wrap">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="medical-industrial">Medical & Industrial</button>
+                <button class="filter-btn" data-filter="iot-embedded">IoT & Embedded</button>
+                <button class="filter-btn" data-filter="digital-art">Creative Tech & Fab</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projects-grid">
+                <!-- Project 1: ESU ATE -->
+                <div class="glass-card project-card" data-category="medical-industrial">
+                    <div class="project-img-container">
+                        <img src="images/projects/esu_test_automation_rig.png" alt="ESU Test Automation">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Medical Device ATE</span>
+                        <h3 class="project-title">ESU Test Automation Rig</h3>
+                        <p class="project-desc">Automated testing system for high-frequency electrosurgical generators. Controls values via serial, captures measurements via camera OCR, and logs values in Excel.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">STM32</span>
+                            <span class="project-tag">Python OCR</span>
+                            <span class="project-tag">RS232</span>
+                            <span class="project-tag">.NET UI</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('esu-ate')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Distributed Temp Controller -->
+                <div class="glass-card project-card" data-category="medical-industrial">
+                    <div class="project-img-container">
+                        <img src="images/projects/dts_sensor_controller.png" alt="DTS Controller">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Industrial Systems</span>
+                        <h3 class="project-title">DTS Sensor Controller</h3>
+                        <p class="project-desc">Multi-channel distributed temperature reading controller for industrial furnaces. Links to Linux embedded processors over Modbus communication.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">STM32</span>
+                            <span class="project-tag">Modbus RTU</span>
+                            <span class="project-tag">RS485</span>
+                            <span class="project-tag">Linux IPC</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('dts-controller')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Kochi Metro Stairs -->
+                <div class="glass-card project-card" data-category="digital-art">
+                    <div class="project-img-container">
+                        <img src="images/projects/madhyamamstairs.jpeg" alt="Kochi Metro Musical Stairs">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Smart Infrastructure</span>
+                        <h3 class="project-title">Metro Musical Stairs</h3>
+                        <p class="project-desc">Kerala's first interactive musical stairs installation at Kochi Metro. Custom optical array detects movement and triggers synthesizer audio and LED arrays.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Raspberry Pi</span>
+                            <span class="project-tag">Beam Sensors</span>
+                            <span class="project-tag">LED Array</span>
+                            <span class="project-tag">Python Audio</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('musical-stairs')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 4: GSM Asset Tracker -->
+                <div class="glass-card project-card" data-category="iot-embedded">
+                    <div class="project-img-container">
+                        <img src="images/projects/kranioz pcb.jpg" alt="GSM/GPRS Tracker">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Industrial IoT</span>
+                        <h3 class="project-title">GSM/GPRS Asset Tracker</h3>
+                        <p class="project-desc">Low-power micro telematics unit matching AIS140 standards. Ultra-low sleep modes provide 30-day standby tracking on a single charge.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Quectel OpenCPU</span>
+                            <span class="project-tag">BOM Sourcing</span>
+                            <span class="project-tag">DFM PCB</span>
+                            <span class="project-tag">GPS/GPRS</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('gsm-tracker')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 5: Gate Automation -->
+                <div class="glass-card project-card" data-category="iot-embedded">
+                    <div class="project-img-container">
+                        <img src="images/projects/smart_swing_gate.png" alt="Gate Automation System">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Home Automation</span>
+                        <h3 class="project-title">Smart Swing Gate Operator</h3>
+                        <p class="project-desc">Automatic gate controller with obstacle safety monitoring, RF remote controls, WiFi-switch trigger, and vehicle approach detections.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">RF 433MHz</span>
+                            <span class="project-tag">Overload Detect</span>
+                            <span class="project-tag">Photo Beam</span>
+                            <span class="project-tag">WiFi Switch</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('gate-automation')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Project 6: Builder Bot 3D Printer -->
+                <div class="glass-card project-card" data-category="digital-art">
+                    <div class="project-img-container">
+                        <img src="images/projects/builderbot.jpg" alt="Builder Bot 3D Printer">
+                    </div>
+                    <div class="project-info">
+                        <span class="badge project-category-badge">Digital Fabrication</span>
+                        <h3 class="project-title">Builder Bot 3D Printer</h3>
+                        <p class="project-desc">Industrial-grade large-format 3D printer featuring auto-calibration, heated enclosure chambers, and dual-extrusion hardware configurations.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">STM32 / ATmega</span>
+                            <span class="project-tag">Stepper Controls</span>
+                            <span class="project-tag">Heater Loops</span>
+                            <span class="project-tag">G-Code</span>
+                        </div>
+                        <button class="project-link" onclick="openProjectModal('builder-bot')">Read Case Study <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div class="modal-body">
+                <img id="modal-img" class="modal-img" src="" alt="Project Image">
+                <div class="modal-header-info">
+                    <span id="modal-badge" class="badge">Category</span>
+                    <h3 id="modal-title" class="modal-title">Project Title</h3>
+                </div>
+                <div id="modal-desc" class="modal-description">
+                    Project details go here.
+                </div>
+                <div class="modal-specs">
+                    <div class="modal-spec-item">
+                        <h4>Role</h4>
+                        <p id="modal-role">Lead Engineer</p>
+                    </div>
+                    <div class="modal-spec-item">
+                        <h4>Microcontroller / Hardware</h4>
+                        <p id="modal-hardware">STM32, PCB</p>
+                    </div>
+                    <div class="modal-spec-item">
+                        <h4>Protocols / APIs</h4>
+                        <p id="modal-protocols">Modbus RTU, RS232</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="background: rgba(255, 255, 255, 0.02);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Get In <span class="text-gradient">Touch</span></h2>
+                <div style="width: 50px; height: 3px; background: var(--gradient-primary); margin: 0 auto;"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's Collaborate</h3>
+                    <p style="color: var(--text-sub);">Whether you need technical consulting, a custom multilayer PCB layout designed, embedded C/C++ firmware written, or test automation engineered, feel free to reach out.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p><a href="mailto:akhiltj9@gmail.com">akhiltj9@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919995416483">+91 999 541 6483</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Kochi, Kerala, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/coolakhil/" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="http://fabacademy.org/2019/labs/kochi/students/akhil-joseph/" target="_blank" class="social-btn"><i class="fa-solid fa-cubes"></i></a>
+                        <a href="mailto:akhiltj9@gmail.com" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <form action="mailto:akhiltj9@gmail.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="yourname@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" class="form-control" placeholder="Tell me about your product concept or project requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">AKHIL<span>JOSEPH</span></div>
+            <div class="copyright">&copy; <span id="year">2026</span> Akhil Joseph. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Responsive Hamburger Menu
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu on navlink click
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth Scroll Active Link Highlight
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Animate Skills Bar on Scroll
+        const skillsSection = document.getElementById('skills');
+        const skillBars = document.querySelectorAll('.skill-bar-fill');
+
+        const animateSkills = () => {
+            const sectionPos = skillsSection.getBoundingClientRect().top;
+            const screenPos = window.innerHeight / 1.2;
+
+            if (sectionPos < screenPos) {
+                skillBars.forEach(bar => {
+                    bar.style.width = bar.getAttribute('data-width');
+                });
+                window.removeEventListener('scroll', animateSkills);
+            }
+        };
+        window.addEventListener('scroll', animateSkills);
+
+        // Projects Sorting Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Toggle active button
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterValue === 'all') {
+                        card.style.display = 'flex';
+                    } else {
+                        if (card.getAttribute('data-category') === filterValue) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
                     }
-                    // Redirect to the URL obtained from the clicked element or the default URL
-                    window.location.href = url;
                 });
             });
-        </script>
-        
-        
-    </body>
+        });
 
-<!-- Mirrored from cooper.kwst.net/site/index4.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 10 Mar 2024 09:54:37 GMT -->
+        // Immersive Case Studies Modal Data
+        const projectData = {
+            'esu-ate': {
+                title: 'ESU & Phaco Machine Automated Test Rig',
+                badge: 'Medical Device Test Automation',
+                img: 'images/projects/esu_test_automation_rig.png',
+                role: 'Technical Consultant',
+                hardware: 'STM32 Microcontroller, Relay Selection Box, High-Precision ADCs',
+                protocols: 'RS232 (Rigol), CAN, .NET GUI Communication, Python OCR',
+                desc: 'A medical-grade test automation rig designed to validate power output characteristics of high-frequency Electrosurgical Units (ESU) and Phacoemulsification devices. The system sets power modes via RS232, acts select channels via a custom relay routing array, reads measurements off a Rigol power analyzer screen using an automated camera feed processed with Python-based OCR, evaluates threshold boundaries, and generates detailed test execution reports in Excel via a custom .NET desktop console.'
+            },
+            'dts-controller': {
+                title: 'Distributed Temperature Sensor (DTS) Controller',
+                badge: 'Industrial Controls',
+                img: 'images/projects/dts_sensor_controller.png',
+                role: 'Project Associate & Developer',
+                hardware: 'STM32 Processor, Solid-State Relay Matrix, Thermocouple Amplifiers',
+                protocols: 'Modbus RTU, RS485, Linux IPC Threading',
+                desc: 'An industrial thermal management system designed to monitor and regulate multiple sensor nodes within process furnaces. Operating on an STM32 MCU, it executes real-time sensor processing and distributes state maps via Modbus RTU over RS485 interfaces. This integrates with an embedded Linux host running local storage, logging, and remote administration clients.'
+            },
+            'musical-stairs': {
+                title: 'Metro Station Musical Staircase',
+                badge: 'Smart Infrastructure',
+                img: 'images/projects/madhyamamstairs.jpeg',
+                role: 'Lead Project Engineer',
+                hardware: 'Raspberry Pi, Through-Beam Photoelectric Sensor Arrays, Constant Current LED Drivers',
+                protocols: 'GPIO Array, Python Synthesizer API, WS2812B Digital Control',
+                desc: 'Kerala\'s first interactive musical stairs project commissioned for Kochi Metro. Standard metro stairs were transformed into a large scale playable instrument. A line of through-beam optical arrays detect user steps in real time, triggering discrete MIDI note polyphonies via Python on an embedded Linux board. Concurrently, high-current digital LED strips animate paths in sync with the musical feedback.'
+            },
+            'gsm-tracker': {
+                title: 'AIS140 Compliant Low-Power GPS Tracker',
+                badge: 'Industrial IoT & Telematics',
+                img: 'images/projects/kranioz pcb.jpg',
+                role: 'Lead Embedded Engineer',
+                hardware: 'Quectel Cellular Baseband, Active Patch GPS, DFM-optimized 4-layer PCB',
+                protocols: 'TCP Socket, NMEA GPS Parsing, Quectel OpenCPU C Framework',
+                desc: 'A vehicle asset tracker developed to comply with strict AIS140 transport standards. Built using a cellular core operating on Quectel OpenCPU SDK, eliminating external MCUs to decrease bill-of-material cost and circuit area. Utilizes aggressive power-saving protocols, custom ignition checking, and sleep scheduling to enable up to 30 days of active tracker reporting on battery backups.'
+            },
+            'gate-automation': {
+                title: 'Smart Swing Gate Operator',
+                badge: 'Home Automation',
+                img: 'images/projects/smart_swing_gate.png',
+                role: 'Embedded Hardware Developer',
+                hardware: 'Dual Wiper Motors, 433MHz RF Decoders, Current Sensor Safeguards',
+                protocols: 'RF Keeloq, Mobile WiFi switches, Sensor Limit Checks',
+                desc: 'A heavy-duty automatic swing gate controller built using local current-monitoring limits to protect actuators from stall stresses. The controller accepts triggers from 433MHz RF remotes, local loops, vehicle-sensing lasers, and digital smartphone relays. Through-beam optical safety beams prevent collision sweeps if obstacles cross active paths.'
+            },
+            'builder-bot': {
+                title: 'Builder Bot Industrial 3D Printer',
+                badge: 'Digital Fabrication',
+                img: 'images/projects/builderbot.jpg',
+                role: 'Lead Embedded Engineer',
+                hardware: 'ATmega2560 MCU, NEMA Stepper Drivers, High-Wattage Heater cartridges, Custom Thermocouples',
+                protocols: 'G-Code serial streams, SPI Temperature readings, Limit switches interrupts',
+                desc: 'An industrial-grade large-scale 3D printer designed for high-strength technical filaments. Developed schematic designs, custom control circuit boards, and custom Marlin-based firmware calibration. Integrated heated chamber controllers, dual extrusion feeds, optical bed-leveling sensors, and safety thermal runaway safeguards.'
+            }
+        };
+
+        const modal = document.getElementById('project-modal');
+
+        window.openProjectModal = (projectId) => {
+            const data = projectData[projectId];
+            if (!data) return;
+
+            document.getElementById('modal-img').src = data.img;
+            document.getElementById('modal-badge').textContent = data.badge;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-desc').textContent = data.desc;
+            document.getElementById('modal-role').textContent = data.role;
+            document.getElementById('modal-hardware').textContent = data.hardware;
+            document.getElementById('modal-protocols').textContent = data.protocols;
+
+            modal.style.display = 'flex';
+            setTimeout(() => {
+                modal.classList.add('active');
+            }, 10);
+            document.body.style.overflow = 'hidden'; // Lock body scroll
+        };
+
+        window.closeProjectModal = () => {
+            modal.classList.remove('active');
+            setTimeout(() => {
+                modal.style.display = 'none';
+            }, 300);
+            document.body.style.overflow = ''; // Unlock scroll
+        };
+
+        // Close modal if clicked outside
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeProjectModal();
+            }
+        });
+    </script>
+</body>
 </html>
