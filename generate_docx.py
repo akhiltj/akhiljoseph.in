@@ -316,6 +316,30 @@ def build():
     doc.save("Akhil_Joseph_Resume.docx")
     print("✓  3-page executive resume compiled → Akhil_Joseph_Resume.docx")
 
+    # Convert to PDF
+    import subprocess
+    import os
+
+    docx_filename = "Akhil_Joseph_Resume.docx"
+    pdf_filename = "Akhil_Joseph_Resume.pdf"
+    docx_path = os.path.abspath(docx_filename)
+    pdf_path = os.path.abspath(pdf_filename)
+
+    print("Converting DOCX to PDF...")
+    try:
+        ps_code = f"""
+        $word = New-Object -ComObject Word.Application
+        $word.Visible = $false
+        $doc = $word.Documents.Open('{docx_path}')
+        $doc.SaveAs('{pdf_path}', 17)
+        $doc.Close()
+        $word.Quit()
+        """
+        subprocess.run(["powershell", "-Command", ps_code], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print(f"✓  3-page executive resume converted to PDF → {pdf_filename}")
+    except Exception as e:
+        print(f"⚠️  Could not convert to PDF: {e}")
+
 
 if __name__ == "__main__":
     build()
