@@ -61,6 +61,9 @@
 
     <!-- Hero Section -->
     <section class="hero" id="hero">
+        <!-- Interactive Particle Mesh Background -->
+        <canvas id="hero-canvas"></canvas>
+        
         <div class="container hero-grid">
             <div class="hero-content">
                 <div class="hero-subtitle">Senior Embedded Systems & Hardware Product Engineer</div>
@@ -73,16 +76,15 @@
                 </div>
             </div>
             <div class="hero-graphic">
-                <div class="circuit-art">
-                    <div class="circuit-inner">
-                        <div class="circuit-core">
-                            <i class="fa-solid fa-microchip"></i>
-                        </div>
-                        <div class="circuit-dot dot-1"></div>
-                        <div class="circuit-dot dot-2"></div>
-                        <div class="circuit-dot dot-3"></div>
-                        <div class="circuit-dot dot-4"></div>
+                <!-- Overlaid Glassmorphic Terminal -->
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">firmware_core.c</span>
                     </div>
+                    <div class="terminal-body" id="terminal-body"></div>
                 </div>
             </div>
         </div>
@@ -765,6 +767,185 @@
                 closeProjectModal();
             }
         });
+
+        // ==========================================================================
+        // Interactive Canvas Particle Mesh
+        // ==========================================================================
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        const mouse = { x: null, y: null, radius: 100 };
+
+        const heroSection = document.getElementById('hero');
+
+        const resizeCanvas = () => {
+            const rect = heroSection.getBoundingClientRect();
+            canvas.width = rect.width || window.innerWidth;
+            canvas.height = rect.height || window.innerHeight;
+            initParticles();
+        };
+
+        window.addEventListener('resize', resizeCanvas);
+        heroSection.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+
+        heroSection.addEventListener('mouseleave', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        class Particle {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.size = Math.random() * 2 + 1;
+                this.speedX = (Math.random() - 0.5) * 0.6;
+                this.speedY = (Math.random() - 0.5) * 0.6;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Bounce off edges
+                if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+            }
+            draw() {
+                ctx.fillStyle = '#00f2fe';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.closePath();
+                ctx.fill();
+            }
+        }
+
+        const initParticles = () => {
+            particles = [];
+            const count = Math.floor((canvas.width * canvas.height) / 12000);
+            const particleCount = Math.min(Math.max(count, 40), 120);
+            for (let i = 0; i < particleCount; i++) {
+                const x = Math.random() * canvas.width;
+                const y = Math.random() * canvas.height;
+                particles.push(new Particle(x, y));
+            }
+        };
+
+        const drawLines = () => {
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 85) {
+                        const opacity = 1 - (dist / 85);
+                        ctx.strokeStyle = `rgba(0, 242, 254, ${opacity * 0.15})`;
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+
+                // Connect to mouse
+                if (mouse.x !== null && mouse.y !== null) {
+                    const dx = particles[i].x - mouse.x;
+                    const dy = particles[i].y - mouse.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < mouse.radius) {
+                        const opacity = 1 - (dist / mouse.radius);
+                        ctx.strokeStyle = `rgba(79, 172, 254, ${opacity * 0.35})`;
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(mouse.x, mouse.y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        };
+
+        const animate = () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            drawLines();
+            requestAnimationFrame(animate);
+        };
+
+        // Initialize Canvas
+        setTimeout(() => {
+            resizeCanvas();
+            animate();
+        }, 100);
+
+
+        // ==========================================================================
+        // Interactive Firmware Terminal Simulation
+        // ==========================================================================
+        const termBody = document.getElementById('terminal-body');
+        const termLines = [
+            { text: '> boot system_init.bin...', color: 'term-gray', delay: 200 },
+            { text: 'CPU: ARM Cortex-M4 @ 168MHz [OK]', color: 'term-green', delay: 400 },
+            { text: 'OS: FreeRTOS Kernel V10.4.3', color: 'term-white', delay: 300 },
+            { text: 'Scheduler: Active on 4 Cores', color: 'term-cyan', delay: 300 },
+            { text: 'Mounting I/O Peripherals...', color: 'term-gray', delay: 500 },
+            { text: '  - UART1 (Modbus RS485): ONLINE', color: 'term-white', delay: 200 },
+            { text: '  - SPI2 (Multilayer PCB Bus): ONLINE', color: 'term-white', delay: 200 },
+            { text: '  - I2C1 (Sensor Calibrator): ONLINE', color: 'term-white', delay: 200 },
+            { text: '  - GPIO (Relay Interlocks): ONLINE', color: 'term-white', delay: 200 },
+            { text: 'Connecting to IoT Gateway...', color: 'term-cyan', delay: 600 },
+            { text: 'WiFi Status: Connected (99.9% Uptime)', color: 'term-green', delay: 400 },
+            { text: 'Gateway ping: 24ms. Handshake OK', color: 'term-green', delay: 300 },
+            { text: 'Loading portfolio_core.elf...', color: 'term-gray', delay: 400 },
+            { text: '----------------------------------', color: 'term-gray', delay: 100 },
+            { text: 'System Status: OPERATIONAL', color: 'term-green', delay: 400 },
+            { text: 'Welcome, Guest. Feel free to explore.', color: 'term-cyan', delay: 500 },
+            { text: 'cmd_prompt > [Waiting for connection...]', color: 'term-white', delay: 400 }
+        ];
+
+        let currentLineIndex = 0;
+
+        const typeTerminal = () => {
+            if (currentLineIndex >= termLines.length) {
+                // Add blinking cursor at the end
+                const cursor = document.createElement('span');
+                cursor.className = 'terminal-cursor';
+                termBody.appendChild(cursor);
+                return;
+            }
+
+            const lineData = termLines[currentLineIndex];
+            const p = document.createElement('div');
+            p.className = lineData.color;
+            termBody.appendChild(p);
+
+            let charIndex = 0;
+            const text = lineData.text;
+
+            const typeChar = () => {
+                if (charIndex < text.length) {
+                    p.textContent += text[charIndex];
+                    charIndex++;
+                    setTimeout(typeChar, 12);
+                } else {
+                    currentLineIndex++;
+                    termBody.scrollTop = termBody.scrollHeight;
+                    setTimeout(typeTerminal, lineData.delay);
+                }
+            };
+
+            typeChar();
+        };
+
+        // Start typing after a short delay
+        setTimeout(typeTerminal, 1000);
     </script>
 </body>
 </html>
